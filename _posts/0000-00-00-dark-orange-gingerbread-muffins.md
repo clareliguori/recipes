@@ -34,7 +34,7 @@ recipe:
     1. Bake for 5 minutes at 425°F. With the oven door closed, lower the temperature to 350°F and bake for another 20–25 minutes. Start checking at 25 minutes total. The muffins are done when a toothpick inserted in the center comes out clean or with a few moist crumbs.
     1. Cool in the pan for 5–10 minutes, then transfer to a wire rack.
 
-    **Standard muffins (24).** Use the same batch of batter. Divide it among 24 lined standard wells, filling each about three-quarters full. Sprinkle each with about 1/2 tsp sparkling sugar. Bake for 5 minutes at 425°F, then lower to 350°F with the oven door closed. Start checking after another 15 minutes (20 minutes total). Use the same toothpick test and cooling instructions.
+    **Standard muffins (24).** Use standard muffin pans and about 1/2 tsp sparkling sugar per muffin. Start checking for doneness at 20 minutes total (15 minutes after lowering the oven to 350°F).
 
     **For either size.** If baking in batches, bring the oven back to 425°F before starting the next batch. Jumbo bake times are estimates and can vary with the pan.
 ---
