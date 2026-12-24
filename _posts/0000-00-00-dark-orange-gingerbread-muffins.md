@@ -13,7 +13,7 @@ recipe:
   ingredients_markdown: |-
     * 3 3/4 cups all-purpose flour
     * 1 1/2 tsp baking soda
-    * 1 1/2 tsp ground ginger
+    * 2 1/2 tsp ground ginger
     * 1 tsp fine salt
     * 3/4 tsp ground cinnamon
     * 3/4 tsp ground cloves
